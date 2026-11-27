@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-24T17:38:03Z",
+  "generatedAt": "2026-11-27T18:24:38Z",
   "repo": "guozichang2007/hfls-mem",
   "count": 4,
-  "imageCount": 4,
+  "imageCount": 0,
   "imageBytes": 853190,
   "posts": [
     {
@@ -32,32 +32,32 @@
       "text": "/>\n\n />\n\n />\n\n />\n\n@",
       "images": [
         {
-          "src": "assets/img/gh/b1e7efceae9d.jpg",
-          "thumb": "assets/img/gh/thumbs/b1e7efceae9d.jpg",
+          "src": "https://github.com/user-attachments/assets/c0cff130-5b5b-480d-a5fb-17f3b69b9b40",
+          "thumb": "https://github.com/user-attachments/assets/c0cff130-5b5b-480d-a5fb-17f3b69b9b40",
           "w": 0,
           "h": 0,
-          "remote": false
+          "remote": true
         },
         {
-          "src": "assets/img/gh/95ba4b9662ac.jpg",
-          "thumb": "assets/img/gh/thumbs/95ba4b9662ac.jpg",
+          "src": "https://github.com/user-attachments/assets/0e4a31cd-2cb7-46f3-9201-f53f9b77aa1f",
+          "thumb": "https://github.com/user-attachments/assets/0e4a31cd-2cb7-46f3-9201-f53f9b77aa1f",
           "w": 0,
           "h": 0,
-          "remote": false
+          "remote": true
         },
         {
-          "src": "assets/img/gh/985249bef735.jpg",
-          "thumb": "assets/img/gh/thumbs/985249bef735.jpg",
+          "src": "https://github.com/user-attachments/assets/a1ccace7-a4f0-4336-9f3a-db126e6b2506",
+          "thumb": "https://github.com/user-attachments/assets/a1ccace7-a4f0-4336-9f3a-db126e6b2506",
           "w": 0,
           "h": 0,
-          "remote": false
+          "remote": true
         },
         {
-          "src": "assets/img/gh/e9c7ee06f8f0.jpg",
-          "thumb": "assets/img/gh/thumbs/e9c7ee06f8f0.jpg",
+          "src": "https://github.com/user-attachments/assets/a50802f1-23b8-4914-9049-603cb3b3c9de",
+          "thumb": "https://github.com/user-attachments/assets/a50802f1-23b8-4914-9049-603cb3b3c9de",
           "w": 0,
           "h": 0,
-          "remote": false
+          "remote": true
         }
       ],
       "likeCount": 0,
